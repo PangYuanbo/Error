@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "error-learning": {
+      "command": "node",
+      "args": ["/Users/aaronpang/MCP/Error/dist/server.js"],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "error-learning": {
+      "command": "node",
+      "args": ["./dist/server.js"],
+      "env": {}
+    }
+  }
+}
